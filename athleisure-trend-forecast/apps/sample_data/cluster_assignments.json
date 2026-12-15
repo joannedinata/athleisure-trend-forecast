@@ -1,0 +1,102 @@
+[
+  {
+    "filename": "img15331_ann243_dress.png",
+    "cluster": 4
+  },
+  {
+    "filename": "img15331_ann244_neckline.png",
+    "cluster": 1
+  },
+  {
+    "filename": "img15331_ann245_headband, head covering, hair accessory.png",
+    "cluster": 2
+  },
+  {
+    "filename": "img15379_ann280_dress.png",
+    "cluster": 4
+  },
+  {
+    "filename": "img15379_ann281_shoe.png",
+    "cluster": 4
+  },
+  {
+    "filename": "img15379_ann282_shoe.png",
+    "cluster": 1
+  },
+  {
+    "filename": "img15379_ann283_neckline.png",
+    "cluster": 1
+  },
+  {
+    "filename": "img15407_ann303_coat.png",
+    "cluster": 4
+  },
+  {
+    "filename": "img15407_ann304_sleeve.png",
+    "cluster": 3
+  },
+  {
+    "filename": "img15407_ann305_sleeve.png",
+    "cluster": 3
+  },
+  {
+    "filename": "img15407_ann306_buckle.png",
+    "cluster": 4
+  },
+  {
+    "filename": "img15407_ann307_collar.png",
+    "cluster": 2
+  },
+  {
+    "filename": "img15407_ann308_pocket.png",
+    "cluster": 3
+  },
+  {
+    "filename": "img15407_ann309_pocket.png",
+    "cluster": 3
+  },
+  {
+    "filename": "img15407_ann310_belt.png",
+    "cluster": 3
+  },
+  {
+    "filename": "img15407_ann311_pants.png",
+    "cluster": 3
+  },
+  {
+    "filename": "img15407_ann312_shoe.png",
+    "cluster": 2
+  },
+  {
+    "filename": "img15407_ann313_shoe.png",
+    "cluster": 1
+  },
+  {
+    "filename": "img15559_ann441_top, t-shirt, sweatshirt.png",
+    "cluster": 4
+  },
+  {
+    "filename": "img15559_ann442_neckline.png",
+    "cluster": 1
+  },
+  {
+    "filename": "img15559_ann443_shorts.png",
+    "cluster": 2
+  },
+  {
+    "filename": "img15559_ann444_shirt, blouse.png",
+    "cluster": 2
+  },
+  {
+    "filename": "img15559_ann445_shoe.png",
+    "cluster": 2
+  },
+  {
+    "filename": "img15559_ann446_shoe.png",
+    "cluster": 2
+  },
+  {
+    "filename": "img15559_ann447_sock.png",
+    "cluster": 1
+  }
+]
